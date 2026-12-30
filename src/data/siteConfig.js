@@ -28,8 +28,8 @@ export const siteConfig = {
     directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=12.9784,77.6408',
   },
   socials: [
-    { label: 'Instagram', handle: '@nrityaqstudio', url: '/contact' },
-    { label: 'YouTube', handle: 'Nrityaq Studio', url: '/contact' },
-    { label: 'Facebook', handle: 'Nrityaq Studio', url: '/contact' },
+    { label: 'Instagram', handle: '@nrityaqstudio', url: 'https://www.instagram.com/nrityaqstudio/' },
+    { label: 'YouTube', handle: 'Nrityaq Studio', url: 'https://www.youtube.com/@nrityaqstudio' },
+    { label: 'Facebook', handle: 'Nrityaq Studio', url: 'https://www.facebook.com/nrityaqstudio' },
   ],
 };

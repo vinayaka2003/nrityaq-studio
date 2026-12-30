@@ -57,7 +57,9 @@ export default function Contact() {
                   </div>
                   <div className="nq-contact-net-item">
                     <img src="/icons/contact-share.png" alt="" className="nq-contact-custom-icon" />
-                    <span>{instagram?.handle}</span>
+                    <a href={instagram?.url} target="_blank" rel="noopener noreferrer">
+                      {instagram?.handle}
+                    </a>
                   </div>
                 </div>
               </div>

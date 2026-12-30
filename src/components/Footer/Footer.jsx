@@ -4,6 +4,9 @@ import Icon from '../Icon/Icon';
 import './Footer.css';
 
 export default function Footer() {
+  const youtube = siteConfig.socials.find((s) => s.label === 'YouTube');
+  const facebook = siteConfig.socials.find((s) => s.label === 'Facebook');
+
   return (
     <footer className="nq-footer">
       <div className="container">
@@ -50,12 +53,24 @@ export default function Footer() {
               >
                 <img src="/icons/footer-location.png" alt="" className="nq-footer__color-icon" />
               </a>
-              <Link to="/contact" className="nq-footer__icon-btn" aria-label="YouTube">
+              <a
+                href={youtube?.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="nq-footer__icon-btn"
+                aria-label="YouTube"
+              >
                 <img src="/icons/footer-youtube.png" alt="" className="nq-footer__color-icon" />
-              </Link>
-              <Link to="/contact" className="nq-footer__icon-btn" aria-label="Facebook">
+              </a>
+              <a
+                href={facebook?.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="nq-footer__icon-btn"
+                aria-label="Facebook"
+              >
                 <img src="/icons/footer-facebook.png" alt="" className="nq-footer__color-icon" />
-              </Link>
+              </a>
             </div>
           </div>
 
