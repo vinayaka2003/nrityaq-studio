@@ -1,0 +1,63 @@
+:root {
+  /* Athletic Gym + Dance Brand Accents */
+  --color-pink: #0284C7;       /* Primary Action: Electric Studio Blue */
+  --color-purple: #4338CA;     /* Deep Athletic Indigo */
+  --color-cyan: #06B6D4;       /* High-Energy Cyan */
+  --gradient-brand: linear-gradient(135deg, #0284C7 0%, #4338CA 55%, #06B6D4 100%);
+
+  /* Rich Light Architectural Surfaces (Zero Full-White Washout) */
+  --color-bg-ivory: #E6EAEF;   /* Primary Studio Concrete-Slate Canvas */
+  --color-bg-blush: #DCE3EC;   /* Cool Steel Tint */
+  --color-bg-lavender: #D3DCE8;/* Deep Athletic Mist */
+  --color-bg-white: #FFFFFF;   /* Crisp Elevated Cards & Capsule */
+
+  /* Neutrals */
+  --color-text-primary: #0B1120;   /* Deep Athletic Ink */
+  --color-text-secondary: #334155; /* Strong Cool Slate */
+  --color-border: #CBD5E1;         /* Crisp Architectural Hairline */
+
+  /* Typography: Google Fonts Only (Inter Grotesque) */
+  --font-display: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Layout */
+  --container-max: 1280px;
+  --gutter-desktop: 64px;
+  --gutter-tablet: 32px;
+  --gutter-mobile: 20px;
+  --nav-height-desktop: 84px;
+  --nav-height-mobile: 68px;
+
+  /* Spacing (8-pt scale) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-30: 120px;
+
+  /* Radii & Elevation */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  --shadow-card: 0 10px 30px rgba(11, 17, 32, 0.08);
+  --shadow-hover: 0 18px 42px rgba(11, 17, 32, 0.13);
+  --shadow-nav: 0 6px 26px rgba(11, 17, 32, 0.08);
+  --shadow-focus: 0 0 0 3px rgba(2, 132, 199, 0.28);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 240ms;
+  --duration-base: 420ms;
+  --duration-slow: 680ms;
+
+  /* Z-index */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-drawer: 60;
+}

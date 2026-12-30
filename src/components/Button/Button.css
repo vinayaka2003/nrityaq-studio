@@ -1,0 +1,75 @@
+.nq-btn-wrap {
+  display: inline-flex;
+}
+
+.nq-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    box-shadow var(--duration-fast) var(--ease-editorial);
+  min-height: 46px;
+  white-space: nowrap;
+}
+
+.nq-btn--md {
+  padding: 14px 28px;
+}
+
+.nq-btn--sm {
+  padding: 11px 22px;
+  font-size: 14px;
+}
+
+.nq-btn--full,
+.nq-btn-wrap:has(.nq-btn--full) {
+  width: 100%;
+}
+
+.nq-btn--primary {
+  background-color: #111111;
+  color: #FFFFFF;
+  border: 1.5px solid #111111;
+}
+
+.nq-btn--primary:hover {
+  background-color: #27272A;
+  border-color: #27272A;
+  box-shadow: var(--shadow-hover);
+}
+
+.nq-btn--secondary {
+  background-color: transparent;
+  color: #111111;
+  border: 1.5px solid #111111;
+}
+
+.nq-btn--secondary:hover {
+  color: #FFFFFF;
+  border-color: #111111;
+  background-color: #111111;
+}
+
+.nq-btn--ghost {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  border: none;
+  padding: 8px 0;
+  min-height: 44px;
+  border-radius: 0;
+}
+
+.nq-btn--ghost:hover {
+  color: var(--color-pink);
+}

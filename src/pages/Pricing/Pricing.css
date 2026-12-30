@@ -1,0 +1,216 @@
+.nq-pricing-section {
+  padding-top: 96px;
+  padding-bottom: 48px;
+}
+
+@media (min-width: 1024px) {
+  .nq-pricing-section {
+    min-height: 100vh;
+    padding-top: 104px;
+    padding-bottom: 36px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.nq-pricing-head {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-8);
+}
+
+.nq-pricing-head__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-top: var(--space-2);
+}
+
+.nq-pricing-head__dot {
+  color: var(--color-pink);
+}
+
+.nq-pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: stretch;
+}
+
+@media (min-width: 640px) {
+  .nq-pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .nq-pricing-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+.nq-pricing-grid__item {
+  display: flex;
+}
+
+.nq-pricing-grid__item>* {
+  width: 100%;
+}
+
+/* Membership Terms Accordion (Smooth Editorial Split) */
+.nq-guidelines__split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .nq-guidelines__split {
+    grid-template-columns: 4fr 8fr;
+    gap: var(--space-16);
+  }
+}
+
+.nq-guidelines__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-top: var(--space-2);
+}
+
+.nq-guidelines__sub {
+  margin-top: var(--space-3);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  max-width: 34ch;
+}
+
+.nq-terms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nq-terms-item {
+  border-radius: 10px;
+  border: 1px solid transparent;
+  padding-inline: 16px;
+  transition:
+    background-color 280ms var(--ease-editorial),
+    border-color 280ms var(--ease-editorial),
+    box-shadow 280ms var(--ease-editorial);
+}
+
+.nq-terms-item:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.nq-terms-item.is-open {
+  background-color: rgba(255, 255, 255, 0.88);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.nq-terms-trigger {
+  width: 100%;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  text-align: left;
+  padding-block: var(--space-4);
+  transition: color 240ms var(--ease-editorial);
+}
+
+.nq-terms-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.nq-terms-num {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-pink);
+  min-width: 24px;
+}
+
+.nq-terms-label {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  transition: color 240ms var(--ease-editorial);
+}
+
+.nq-terms-trigger:hover .nq-terms-label,
+.nq-terms-item.is-open .nq-terms-label {
+  color: var(--color-pink);
+}
+
+.nq-terms-icon-wrap {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-ivory);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition:
+    background-color 260ms var(--ease-editorial),
+    border-color 260ms var(--ease-editorial),
+    color 260ms var(--ease-editorial);
+}
+
+.nq-terms-icon-wrap.is-open {
+  background-color: var(--color-pink);
+  border-color: var(--color-pink);
+  color: #FFFFFF;
+}
+
+.nq-terms-chevron {
+  color: inherit;
+}
+
+.nq-terms-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 340ms var(--ease-editorial),
+    opacity 280ms var(--ease-editorial);
+}
+
+.nq-terms-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.nq-terms-panel__inner {
+  overflow: hidden;
+}
+
+.nq-terms-answer {
+  padding-left: 40px;
+  padding-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+  max-width: 62ch;
+}

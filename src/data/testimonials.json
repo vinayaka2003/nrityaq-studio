@@ -1,0 +1,72 @@
+[
+  {
+    "id": "rev-1",
+    "initials": "AR",
+    "name": "Ananya Rao",
+    "source": "CONTEMPORARY & VIP MEMBER",
+    "quote": "\"The sprung maple floor and morning natural light make every rehearsal feel effortless. Coaches break down technique without any intimidation.\""
+  },
+  {
+    "id": "rev-2",
+    "initials": "RM",
+    "name": "Rohan Malhotra",
+    "source": "CONDITIONING & FITNESS MEMBER",
+    "quote": "\"Cardio-rhythm sessions completely replaced my boring treadmill routine. High energy, great acoustics, and genuine consistency.\""
+  },
+  {
+    "id": "rev-3",
+    "initials": "MK",
+    "name": "Meera Kulkarni",
+    "source": "WELLNESS & MOBILITY MEMBER",
+    "quote": "\"Clean changing suites, thoughtful recovery flows, and a calm studio atmosphere. It is the highlight of my weekday mornings.\""
+  },
+  {
+    "id": "rev-4",
+    "initials": "VS",
+    "name": "Vikramaditya Sen",
+    "source": "PERSONAL TRAINING MEMBER",
+    "quote": "\"Four 1-on-1 sessions a month fixed my posture and ankle stability faster than a year of solo workouts.\""
+  },
+  {
+    "id": "rev-5",
+    "initials": "NP",
+    "name": "Nandini Patel",
+    "source": "KIDS & TEENS PARENT",
+    "quote": "\"My daughter looks forward to her evening batch every week. The instructors balance discipline with genuine warmth.\""
+  },
+  {
+    "id": "rev-6",
+    "initials": "AK",
+    "name": "Arjun Kapoor",
+    "source": "VIP ALL-ACCESS MEMBER",
+    "quote": "\"Being able to switch between evening dance choreography and weekend conditioning under one roof keeps me consistent.\""
+  },
+  {
+    "id": "rev-7",
+    "initials": "SD",
+    "name": "Shruti Deshmukh",
+    "source": "STANDARD MEMBER",
+    "quote": "\"Started as a complete beginner with zero rhythm. Three months in, I feel lighter, stronger, and confident on the floor.\""
+  },
+  {
+    "id": "rev-8",
+    "initials": "KR",
+    "name": "Kabir Reddy",
+    "source": "WEEKEND WORKSHOP REGULAR",
+    "quote": "\"The sound system and stage lighting during weekend jams give the whole room concert energy without feeling crowded.\""
+  },
+  {
+    "id": "rev-9",
+    "initials": "PG",
+    "name": "Priya Gupta",
+    "source": "MORNING WELLNESS BATCH",
+    "quote": "\"Gentle mobility and breathwork in the sunlit suite completely eased my desk-job back stiffness.\""
+  },
+  {
+    "id": "rev-10",
+    "initials": "DM",
+    "name": "Devika Menon",
+    "source": "DAY PASS TO VIP MEMBER",
+    "quote": "\"Came in on a ₹499 Day Pass to test the floor and signed up for VIP the same evening. Best studio space in the city.\""
+  }
+]

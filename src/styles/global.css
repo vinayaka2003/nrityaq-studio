@@ -1,0 +1,184 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
+/* Responsive Container: 1280px max, 20px mobile / 32px tablet / 64px desktop */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-mobile);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-inline: var(--gutter-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-inline: var(--gutter-desktop);
+  }
+}
+
+/* Editorial Section Rhythm */
+.section {
+  padding-block: 56px;
+}
+
+@media (min-width: 640px) {
+  .section {
+    padding-block: 72px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: var(--space-24);
+  }
+}
+
+.section--ivory {
+  background-color: var(--color-bg-ivory);
+}
+
+.section--white {
+  background: linear-gradient(180deg, #E6EAEF 0%, #DCE3EC 100%);
+}
+
+.section--blush {
+  background-color: var(--color-bg-blush);
+}
+
+.section--lavender {
+  background-color: var(--color-bg-lavender);
+}
+
+/* Editorial Typography Helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-purple);
+}
+
+@media (min-width: 640px) {
+  .eyebrow {
+    font-size: 12px;
+  }
+}
+
+.page-header {
+  padding-top: 108px;
+  padding-bottom: 0;
+  background-color: var(--color-bg-ivory);
+}
+
+@media (min-width: 1024px) {
+  .page-header {
+    padding-top: 132px;
+    padding-bottom: 0;
+  }
+}
+
+.page-header + .section {
+  padding-top: var(--space-8);
+}
+
+.page-header__inner {
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.page-header__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-top: var(--space-2);
+}
+
+.page-header__dot {
+  color: var(--color-pink);
+}
+
+.page-header__lead {
+  margin-top: var(--space-4);
+  font-size: clamp(1.0625rem, 1.5vw, 1.1875rem);
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+  max-width: 58ch;
+}
+
+/* Placeholder Badge for Missing Business Info */
+.placeholder-note {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-blush);
+  border: 1px solid var(--color-border);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-purple);
+}
+
+/* Google Material Symbols Rounded */
+.material-symbols-rounded {
+  font-family: 'Material Symbols Rounded';
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Accessible Keyboard Focus */
+:focus-visible {
+  outline: 2px solid var(--color-purple);
+  outline-offset: 3px;
+}
+
+/* Reduced Motion Fallback */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

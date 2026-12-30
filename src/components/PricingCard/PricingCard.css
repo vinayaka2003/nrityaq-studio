@@ -1,0 +1,240 @@
+.nq-pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 28px 24px 24px;
+  background: linear-gradient(180deg, #F4F8FC 0%, #FFFFFF 38%);
+  border: 1px solid rgba(2, 132, 199, 0.14);
+  border-radius: 20px;
+  will-change: transform;
+  transform-style: preserve-3d;
+  box-shadow:
+    0 6px 24px rgba(15, 23, 42, 0.05),
+    0 1px 3px rgba(15, 23, 42, 0.03);
+  transition:
+    box-shadow 380ms var(--ease-editorial),
+    border-color 380ms var(--ease-editorial),
+    background 380ms var(--ease-editorial);
+}
+
+.nq-pricing-card:hover {
+  box-shadow:
+    0 24px 48px rgba(2, 132, 199, 0.12),
+    0 8px 18px rgba(15, 23, 42, 0.06);
+  border-color: rgba(2, 132, 199, 0.42);
+}
+
+.nq-pricing-card--featured {
+  background:
+    radial-gradient(circle at 90% 8%, rgba(56, 189, 248, 0.35) 0%, rgba(2, 132, 199, 0) 52%),
+    linear-gradient(155deg, #0284C7 0%, #0369A1 54%, #3730A3 100%);
+  border: 1px solid rgba(125, 211, 252, 0.45);
+  box-shadow:
+    0 24px 50px rgba(2, 132, 199, 0.28),
+    0 6px 18px rgba(55, 48, 163, 0.18);
+}
+
+.nq-pricing-card--featured:hover {
+  border-color: rgba(186, 230, 253, 0.75);
+  box-shadow:
+    0 32px 62px rgba(2, 132, 199, 0.36),
+    0 10px 24px rgba(55, 48, 163, 0.24);
+}
+
+.nq-pricing-card__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nq-pricing-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.nq-pricing-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nq-pricing-card__name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+.nq-pricing-card--featured .nq-pricing-card__name {
+  color: #FFFFFF;
+}
+
+.nq-pricing-card__desc {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.nq-pricing-card--featured .nq-pricing-card__desc {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.nq-pricing-card__rate-box {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(11, 17, 32, 0.08);
+}
+
+.nq-pricing-card--featured .nq-pricing-card__rate-box {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.nq-pricing-card__price {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  color: var(--color-text-primary);
+}
+
+.nq-pricing-card--featured .nq-pricing-card__price {
+  color: #FFFFFF;
+}
+
+.nq-pricing-card__cadence {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.nq-pricing-card--featured .nq-pricing-card__cadence {
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.nq-pricing-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex: 1;
+}
+
+.nq-pricing-card__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+
+.nq-pricing-card--featured .nq-pricing-card__item {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.nq-pricing-card__check-wrap {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background-color: rgba(2, 132, 199, 0.1);
+  color: var(--color-pink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 260ms var(--ease-editorial), color 260ms var(--ease-editorial);
+}
+
+.nq-pricing-card:hover .nq-pricing-card__check-wrap {
+  background-color: rgba(2, 132, 199, 0.18);
+  color: #0369A1;
+}
+
+.nq-pricing-card--featured .nq-pricing-card__check-wrap {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+.nq-pricing-card--featured:hover .nq-pricing-card__check-wrap {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+}
+
+.nq-pricing-card__check {
+  color: inherit;
+}
+
+.nq-pricing-card__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(2, 132, 199, 0.22);
+  background-color: #F0F7FF;
+  color: #0369A1;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition:
+    background-color 260ms var(--ease-editorial),
+    border-color 260ms var(--ease-editorial),
+    color 260ms var(--ease-editorial),
+    transform 180ms var(--ease-editorial),
+    box-shadow 260ms var(--ease-editorial);
+}
+
+.nq-pricing-card__btn-arrow {
+  transition: transform 260ms var(--ease-editorial);
+}
+
+.nq-pricing-card__btn:hover {
+  border-color: #0284C7;
+  background-color: #0284C7;
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.24);
+}
+
+.nq-pricing-card__btn:hover .nq-pricing-card__btn-arrow {
+  transform: translateX(4px);
+}
+
+.nq-pricing-card__btn:active {
+  transform: scale(0.98);
+}
+
+.nq-pricing-card__btn--featured {
+  background: #FFFFFF;
+  border-color: transparent;
+  color: #0369A1;
+  box-shadow: 0 10px 24px rgba(11, 17, 32, 0.16);
+}
+
+.nq-pricing-card__btn--featured:hover {
+  background: #0B1120;
+  border-color: transparent;
+  color: #FFFFFF;
+  box-shadow: 0 12px 28px rgba(11, 17, 32, 0.3);
+}
